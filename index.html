@@ -319,20 +319,26 @@
         ];
 
         function handleImgError(img) {
-            let src = img.getAttribute('src');
-            if (src.includes('images/')) {
-                img.src = src.replace('images/', '');
-            } else if (!src.endsWith('.jpg.jpg')) {
-                img.src = src.replace('.jpg', '.jpg.jpg');
+            const step = Number(img.dataset.errStep || "0");
+            const origFile = img.dataset.origFile || "";
+            if (step === 0 && origFile) {
+                img.dataset.errStep = "1";
+                img.src = origFile;
+            } else if (step === 1 && origFile && !origFile.endsWith(".jpg.jpg")) {
+                img.dataset.errStep = "2";
+                img.src = "images/" + origFile.replace(/\.jpg$/i, ".jpg.jpg");
+            } else {
+                img.onerror = null;
             }
         }
 
         function buildGalleryHTML(filesArray) {
             return filesArray.map((file, index) => {
                 const loadAttr = index < 8 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+                const safeFile = file.replace(/"/g, "&quot;");
                 return `
                     <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
-                        <img src="images/${file}" alt="Trogerism Photography" ${loadAttr} decoding="async" onerror="handleImgError(this)">
+                        <img src="images/${safeFile}" data-orig-file="${safeFile}" data-err-step="0" alt="Trogerism Photography" ${loadAttr} decoding="async" onerror="handleImgError(this)">
                         <div class="watermark-text">&copy; Trogerism Photography</div>
                     </div>
                 `;
