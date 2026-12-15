@@ -14,7 +14,7 @@
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="dns-prefetch" href="https://fonts.googleapis">
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
 
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -167,40 +167,38 @@
     </div>
 
     <script>
+        // Chapter 1: Landscapes — Mist & High Ground -> Water & Movement -> Open Coast & Horizon
         const landscapeFiles = [
-            // Updated Landscapes
-            "landscapes - rooftops - snow - hill - photography - penrith.jpg",
-            "landscape - river - lake - mountains - photography - ullswater.jpg",
-            "landscape - swans - misty - mountians - lake - photography - ullswater.jpg",
-            "landscape - swans - rocky - hillside - lake - photography - ullswater.jpg",
-            "landscape - island - trees - lake - mountains - photography - ullswater.jpg",
-            "landscape - photographer - misty - lake - trees - photography - ullswater.jpg",
-            "landscape - boat - misty - mountains - lake - photography - ullswater.jpg",
             "landscape - misty - mountain - ridge - trees - photography - ullswater.jpg",
             "landscape - bench - misty - mountains - valley - photography - glenridding.jpg",
-
-            // Existing Landscapes
-            "Lakeside-bird-wildlife-nature-photography-1.jpg.jpg",
-            "waterfall-cascades-woods-nature-photography-1.jpg.jpg",
-            "candid - landscape - lone figure standing on edge of dramatic white chalk cliff at Seven Sisters.jpg",
-            "on-the-hill-scenic-valley-landscape-photography-1.jpg.jpg",
-            "candid - landscape - couple walking down a dirt path towards the historic coastguard cottages with the dramatic white chalk cliffs of the Seven Sisters in the background.jpg",
+            "landscapes - rooftops - snow - hill - photography - penrith.jpg",
+            "landscape - river - lake - mountains - photography - ullswater.jpg",
+            "landscape - island - trees - lake - mountains - photography - ullswater.jpg",
+            "landscape - boat - misty - mountains - lake - photography - ullswater.jpg",
+            "landscape - swans - misty - mountians - lake - photography - ullswater.jpg",
+            "landscape - swans - rocky - hillside - lake - photography - ullswater.jpg",
+            "landscape - photographer - misty - lake - trees - photography - ullswater.jpg",
             "lakeside-landscape-mountains-scenic-photography-2.jpg.jpg",
-            "waterfall-rocky-stream-nature-photography-2.jpg.jpg",
-            "on-the-hill-mountains-woodland-landscape-photography-2.jpg.jpg",
             "lakeside-hills-scenic-landscape-photography-3.jpg.jpg",
-            "waterfall-forest-creek-nature-photography-3.jpg.jpg",
             "on-the-hill-lake-view-landscape-photography-3.jpg.jpg",
-            "candid - landscape - hikers with walking poles and backpacks walking along coastal path with distant lighthouse at Seven Sisters.jpg",
             "on-the-hill-shoreline-mountains-landscape-photography-4.jpg.jpg",
             "lakeside-sailboat-reflection-landscape-photography-5.jpg.jpg",
-            "waterfall-woodland-cascades-nature-photography-5.jpg.jpg",
-            "candid - landscape - historic coastguard cottages in foreground with person walking near wooden gate and Seven Sisters cliffs in background.jpg",
             "lakeside-shoreline-trees-landscape-photography-6.jpg.jpg",
             "lakeside-pathway-hills-scenic-photography-7.jpg.jpg",
             "lakeside-woodland-view-landscape-photography-8.jpg.jpg",
-            "candid - landscape - small group of people standing near edge of high cliff overlooking the sea with distant sailboat.jpg",
             "lakeside-ripples-water-texture-photography-9.jpg.jpg",
+            "Lakeside-bird-wildlife-nature-photography-1.jpg.jpg",
+            "waterfall-cascades-woods-nature-photography-1.jpg.jpg",
+            "waterfall-rocky-stream-nature-photography-2.jpg.jpg",
+            "waterfall-forest-creek-nature-photography-3.jpg.jpg",
+            "waterfall-woodland-cascades-nature-photography-5.jpg.jpg",
+            "on-the-hill-scenic-valley-landscape-photography-1.jpg.jpg",
+            "on-the-hill-mountains-woodland-landscape-photography-2.jpg.jpg",
+            "candid - landscape - lone figure standing on edge of dramatic white chalk cliff at Seven Sisters.jpg",
+            "candid - landscape - couple walking down a dirt path towards the historic coastguard cottages with the dramatic white chalk cliffs of the Seven Sisters in the background.jpg",
+            "candid - landscape - hikers with walking poles and backpacks walking along coastal path with distant lighthouse at Seven Sisters.jpg",
+            "candid - landscape - historic coastguard cottages in foreground with person walking near wooden gate and Seven Sisters cliffs in background.jpg",
+            "candid - landscape - small group of people standing near edge of high cliff overlooking the sea with distant sailboat.jpg",
             "candid - landscape - group of people standing near edge of chalk path with Seven Sisters cliff in background.jpg",
             "candid - landscape - woman carrying backpack and walking down coastal path with hikers and Seven Sisters cliffs in background.jpg",
             "candid - portrait - woman holding black parasol and vintage camera standing on coastal path near wire fence.jpg",
@@ -215,120 +213,105 @@
             "solitary - figure - coastal - pier - bognor - regis (1 of 1).jpg"
         ];
 
+        // Chapter 2: Street & Urban — Village & Town Life -> Windows, Reflections & Motion -> Everyday Passersby
         const streetFiles = [
-            // Updated Urban & Street
             "urban - village - street - pub - photography - pooley - bridge.jpg",
             "urban - shopkeeper - storefront - street - photography - pooley - bridge.jpg",
+            "urban - cyclist - pier - lake - photography - glenridding.jpg",
             "urban - castle - street - photography - carlisle.jpg",
             "Urban - stone - archway - street - photography - carlisle.jpg",
             "Urban - street - passervby - documentary - photography - carlisle.jpg",
-            "urban - cyclist - pier - lake - photography - glenridding.jpg",
-
-            // Existing Street & Urban
-            "untitled (1 of 1).jpg",
-            "untitled (12 of 1).jpg",
-            "untitled (3 of 1).jpg",
-            "untitled (18 of 1).jpg",
-            "untitled (5 of 1).jpg",
-            "untitled (24 of 1).jpg",
-            "untitled (7 of 1).jpg",
-            "untitled (30 of 1).jpg",
-            "untitled (10 of 1).jpg",
-            "untitled (36 of 1).jpg",
-            "untitled (2 of 1).jpg",
-            "untitled (15 of 1).jpg",
-            "untitled (4 of 1).jpg",
-            "untitled (20 of 1).jpg",
-            "untitled (6 of 1).jpg",
-            "untitled (25 of 1).jpg",
-            "untitled (8 of 1).jpg",
-            "untitled (31 of 1).jpg",
-            "untitled (9 of 1).jpg",
-            "untitled (37 of 1).jpg",
-            "untitled (11 of 1).jpg",
-            "untitled (13 of 1).jpg",
-            "untitled (14 of 1).jpg",
-            "untitled (16 of 1).jpg",
-            "untitled (17 of 1).jpg",
-            "untitled (19 of 1).jpg",
-            "untitled (21 of 1).jpg",
-            "untitled (22 of 1).jpg",
-            "untitled (23 of 1).jpg",
-            "untitled (26 of 1).jpg",
-            "untitled (27 of 1).jpg",
-            "untitled (28 of 1).jpg",
-            "untitled (29 of 1).jpg",
-            "untitled (32 of 1).jpg",
-            "untitled (33 of 1).jpg",
-            "untitled (34 of 1).jpg",
-            "untitled (35 of 1).jpg",
-            "untitled (38 of 1).jpg",
-            "candid - alleyway - woman smoking cigarette next to rubbish bins - framed by ornate metal gate in Arundel.jpg",
-            "candid - beach - stroll - coastal - documentary - photography - bognor - regis (1 of 1).jpg",
             "candid - street - busker playing acoustic guitar and singing into microphone - standing outside Norfolk Arms pub in Arundel.jpg",
             "candid - street - cafe scene - man and woman sitting at table - child and woman walking past storefront window (1 of 1).jpg",
             "candid - street - cafe scene - woman sitting at outdoor table - reflection in window - man and woman walking past (1 of 1).jpg",
             "candid - street - couple standing outside cafe window - reflection of historic half-timbered houses and street scene.jpg",
-            "candid - street - cyclist - riding bicycle - framed through fence bars - urban street (1 of 1).jpg",
-            "candid - street - group of people - sitting and standing - bus stop bench - Welcome to High Street's Co-op sign (1 of 1).jpg",
-            "candid - street - man - mobility scooter - alleyway - historic buildings - steps (1 of 1).jpg",
-            "candid - street - man - mobility scooter - path - historic timber framed village (1 of 1).jpg",
-            "candid - street - man - showing phone - woman - indoor - shields (1 of 1).jpg",
-            "candid - street - man - woman - shopping - market stall - baskets (1 of 1).jpg",
-            "candid - street - man and woman walking - historic building with domed roof - parked cars - stone wall (1 of 1).jpg",
-            "candid - street - man walking - bicycle rider - bridge - modern apartment building with scaffolding (1 of 1).jpg",
-            "candid - street - street performer on stilts - juggling clubs - historic building facade - pedestrians watching (1 of 1).jpg",
-            "candid - street - two people - walking - metallic sphere structure - circular pattern - modern building facade (1 of 1).jpg",
             "candid - street - woman - sitting indoors - drinking through straw - storefront window - nail salon (1 of 1).jpg",
             "candid - street - woman - standing indoors - styling hair - storefront window - white awning (1 of 1).jpg",
             "candid - street - woman holding mirror reflecting herself - standing near back of white Toyota pickup truck - historic brick building facade.jpg",
+            "candid - street - cyclist - riding bicycle - framed through fence bars - urban street (1 of 1).jpg",
+            "candid - street - man walking - bicycle rider - bridge - modern apartment building with scaffolding (1 of 1).jpg",
+            "candid - street - street performer on stilts - juggling clubs - historic building facade - pedestrians watching (1 of 1).jpg",
+            "candid - street - two people - walking - metallic sphere structure - circular pattern - modern building facade (1 of 1).jpg",
+            "candid - street - man and woman walking - historic building with domed roof - parked cars - stone wall (1 of 1).jpg",
+            "candid - street - man - mobility scooter - alleyway - historic buildings - steps (1 of 1).jpg",
+            "candid - street - man - mobility scooter - path - historic timber framed village (1 of 1).jpg",
+            "candid - street - group of people - sitting and standing - bus stop bench - Welcome to High Street's Co-op sign (1 of 1).jpg",
+            "candid - street - man - showing phone - woman - indoor - shields (1 of 1).jpg",
+            "candid - street - man - woman - shopping - market stall - baskets (1 of 1).jpg",
+            "candid - alleyway - woman smoking cigarette next to rubbish bins - framed by ornate metal gate in Arundel.jpg",
             "candid - street - woman in sun hat pushing stroller with cooler box - walking past stone wall and greenery in Arundel.jpg",
             "candid - street - woman walking - double decker bus - not in service sign - bus stop (1 of 1).jpg",
             "candid - street - woman wearing sun hat - walking past historic brick building - arched doorway - window (1 of 1).jpg",
             "candid - street - woman wearing sun visor and patterned trousers - sitting on curb next to storefront - wet paint sign - water bottle.jpg",
-            "urban - basketball - court - street - photography - o2 - arena (1 of 1).jpg" // removed
+            "candid - beach - stroll - coastal - documentary - photography - bognor - regis (1 of 1).jpg",
+            "untitled (1 of 1).jpg",
+            "untitled (2 of 1).jpg",
+            "untitled (3 of 1).jpg",
+            "untitled (4 of 1).jpg",
+            "untitled (5 of 1).jpg",
+            "untitled (6 of 1).jpg",
+            "untitled (7 of 1).jpg",
+            "untitled (8 of 1).jpg",
+            "untitled (9 of 1).jpg",
+            "untitled (10 of 1).jpg",
+            "untitled (11 of 1).jpg",
+            "untitled (12 of 1).jpg",
+            "untitled (13 of 1).jpg",
+            "untitled (14 of 1).jpg",
+            "untitled (15 of 1).jpg",
+            "untitled (16 of 1).jpg",
+            "untitled (17 of 1).jpg",
+            "untitled (18 of 1).jpg",
+            "untitled (19 of 1).jpg",
+            "untitled (20 of 1).jpg",
+            "untitled (21 of 1).jpg",
+            "untitled (22 of 1).jpg",
+            "untitled (23 of 1).jpg",
+            "untitled (24 of 1).jpg",
+            "untitled (25 of 1).jpg",
+            "untitled (26 of 1).jpg",
+            "untitled (27 of 1).jpg",
+            "untitled (28 of 1).jpg",
+            "untitled (29 of 1).jpg",
+            "untitled (30 of 1).jpg",
+            "untitled (31 of 1).jpg",
+            "untitled (32 of 1).jpg",
+            "untitled (33 of 1).jpg",
+            "untitled (34 of 1).jpg",
+            "untitled (35 of 1).jpg",
+            "untitled (36 of 1).jpg",
+            "untitled (37 of 1).jpg",
+            "untitled (38 of 1).jpg"
         ];
 
+        // Chapter 3: Architecture — Stonework & Bridges -> Sacred Vaults & Light -> Coastal & Timber Form
         const architectureFiles = [
-            // Updated Architecture
-            "Urban - cathedral - ceiling - architecture - photography - carlisle.jpg",
-            "urban - cathedral - arches - architecture - photography - carlisle.jpg",
-            "urban - cathedral - organ - architecture - photography - carlisle.jpg",
             "urban - station - hotel - castle - ruins - photography - penrith.jpg",
             "urban - winding - road - bridge - photography - glenridding.jpg",
             "urban - archway - architecture - photography.jpg",
-
-            // Existing Architecture (Sorted from previous collections)
-            "calm - waters -reflected - architecture - photography - chichester (1 of 1).jpg",
-            "candid - landscape - historic castle tower - timber framed Tudor house - waterfront brick wall (1 of 1).jpg",
-            "candid - landscape - person with hat - standing - historic barn - corrugated shed - fence - trees (1 of 1).jpg",
-            "candid - landscape - woman - walking - grass - historic timber framed buildings (1 of 1).jpg",
+            "urban - cathedral - arches - architecture - photography - carlisle.jpg",
+            "urban - cathedral - organ - architecture - photography - carlisle.jpg",
+            "Urban - cathedral - ceiling - architecture - photography - carlisle.jpg",
             "historic - cathedral - architecture - dramatic - sky - photography - chichester - cathedral (1 of 1).jpg",
-            "seaside - architecture - candid - documentary - photography - west - wittering (1 of 1).jpg",
-            "candid - interior - cathedral nave - woman walking in sunlight - stone columns - stained glass windows (1 of 1).jpg"
+            "candid - interior - cathedral nave - woman walking in sunlight - stone columns - stained glass windows (1 of 1).jpg",
+            "candid - landscape - historic castle tower - timber framed Tudor house - waterfront brick wall (1 of 1).jpg",
+            "candid - landscape - woman - walking - grass - historic timber framed buildings (1 of 1).jpg",
+            "candid - landscape - person with hat - standing - historic barn - corrugated shed - fence - trees (1 of 1).jpg",
+            "calm - waters -reflected - architecture - photography - chichester (1 of 1).jpg",
+            "seaside - architecture - candid - documentary - photography - west - wittering (1 of 1).jpg"
         ];
 
         function handleImgError(img) {
-            const step = Number(img.dataset.errStep || "0");
-            const origFile = img.dataset.origFile || "";
-            if (step === 0 && origFile) {
-                img.dataset.errStep = "1";
-                img.src = origFile;
-            } else if (step === 1 && origFile && !origFile.endsWith(".jpg.jpg")) {
-                img.dataset.errStep = "2";
-                img.src = "images/" + origFile.replace(/\.jpg$/i, ".jpg.jpg");
-            } else {
-                img.onerror = null;
-            }
+            img.onerror = null;
         }
 
         function buildGalleryHTML(filesArray) {
             return filesArray.map((file, index) => {
-                const loadAttr = index < 8 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+                const loadAttr = index < 10 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
                 const safeFile = file.replace(/"/g, "&quot;");
                 return `
                     <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
-                        <img src="images/${safeFile}" data-orig-file="${safeFile}" data-err-step="0" alt="Trogerism Photography" ${loadAttr} decoding="async" onerror="handleImgError(this)">
+                        <img src="images/${safeFile}" alt="Trogerism Photography" ${loadAttr} decoding="async" onerror="handleImgError(this)">
                         <div class="watermark-text">&copy; Trogerism Photography</div>
                     </div>
                 `;
