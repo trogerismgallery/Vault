@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Trogerism Photography: Narrative-driven street and documentary photography from Bognor Regis and beyond. Exploring the geometry of human behavior through a Canon lens.">
+    <meta name="description" content="Trogerism Photography: Narrative-driven street, landscape, and architecture photography from Bognor Regis and beyond. Exploring the geometry of human behavior and place through a Canon lens.">
     
     <meta property="og:title" content="Trogerism Photography">
-    <meta property="og:description" content="Narrative-driven street and documentary photography.">
+    <meta property="og:description" content="Narrative-driven street, landscape, and architecture photography.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://trogerismphotography.com">
     
@@ -107,7 +107,7 @@
         <h1 onclick="switchView('home')">TROGERISM PHOTOGRAPHY</h1>
         <div class="sub-name">Tom Rogers</div>
         <div class="location">Bognor Regis, UK</div>
-        <div class="header-update-note">Last Updated: October 2026</div>
+        <div class="header-update-note">Last Updated: December 2026</div>
         <div class="top-contact-bar">
             <a href="mailto:trogerismphotography@yahoo.com">Contact</a> | 
             <a href="https://www.instagram.com/tomrogers1981" target="_blank">Instagram</a>
@@ -119,17 +119,19 @@
         <button class="action-btn" id="btn-about" onclick="switchView('about')">About Me</button>
         <button class="action-btn" id="btn-landscapes" onclick="switchView('landscapes')">Landscapes</button>
         <button class="action-btn" id="btn-street" onclick="switchView('street')">Street & Urban</button>
+        <button class="action-btn" id="btn-architecture" onclick="switchView('architecture')">Architecture</button>
     </div>
 
     <!-- Home Landing Section -->
     <section id="home-section" class="page-view active-view">
         <h2 class="home-hero-title">Welcome to Trogerism Photography</h2>
         <div class="intro-text">
-            <p>Take a look around my photos capturing everyday life, people out and about, and quiet coastal spots. Have a click on a collection below to get started.</p>
+            <p>Take a look around my photos capturing everyday life, people out and about, quiet coastal spots, and striking architecture. Have a click on a collection below to get started.</p>
         </div>
         <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
             <button class="action-btn" onclick="switchView('landscapes')" style="background: #000; color: #fff; padding: 12px 30px;">Explore Landscapes</button>
             <button class="action-btn" onclick="switchView('street')" style="background: #000; color: #fff; padding: 12px 30px;">Explore Street & Urban</button>
+            <button class="action-btn" onclick="switchView('architecture')" style="background: #000; color: #fff; padding: 12px 30px;">Explore Architecture</button>
         </div>
     </section>
 
@@ -161,15 +163,26 @@
 
     <div style="display:none;">
         street photography documentary photography black and white photography urban lifestyle coastal photography architecture photography candid photography Canon photography narrative photography
-        #streetphotography #documentaryphotography #bnwphotography #urbanphotography #coastalphotography #candidphotography #canonphotography #narrativephotography
+        #streetphotography #documentaryphotography #bnwphotography #urbanphotography #coastalphotography #architecturephotography #candidphotography #canonphotography #narrativephotography
     </div>
 
     <script>
         const landscapeFiles = [
+            // New Landscapes
+            "landscape - rooftops - snow - hill - photography - penrith.jpg",
+            "landscape - river - lake - mountains - photography - ullswater.jpg",
+            "landscape - swans - misty - mountains - lake - photography - ullswater.jpg",
+            "landscape - swans - rocky - hillside - lake - photography - ullswater.jpg",
+            "landscape - island - trees - lake - mountains - photography - ullswater.jpg",
+            "landscape - photographer - misty - lake - trees - photography - ullswater.jpg",
+            "landscape - boat - misty - mountains - lake - photography - ullswater.jpg",
+            "landscape - misty - mountain - ridge - trees - photography - ullswater.jpg",
+            "landscape - bench - misty - mountains - valley - photography - patterdale.jpg",
+
+            // Existing Landscapes
             "Lakeside-bird-wildlife-nature-photography-1.jpg.jpg",
             "waterfall-cascades-woods-nature-photography-1.jpg.jpg",
             "candid - landscape - lone figure standing on edge of dramatic white chalk cliff at Seven Sisters.jpg",
-            "calm - waters -reflected - architecture - photography - chichester (1 of 1).jpg",
             "on-the-hill-scenic-valley-landscape-photography-1.jpg.jpg",
             "candid - landscape - couple walking down a dirt path towards the historic coastguard cottages with the dramatic white chalk cliffs of the Seven Sisters in the background.jpg",
             "lakeside-landscape-mountains-scenic-photography-2.jpg.jpg",
@@ -180,18 +193,15 @@
             "on-the-hill-lake-view-landscape-photography-3.jpg.jpg",
             "candid - landscape - hikers with walking poles and backpacks walking along coastal path with distant lighthouse at Seven Sisters.jpg",
             "on-the-hill-shoreline-mountains-landscape-photography-4.jpg.jpg",
-            "candid - landscape - historic castle tower - timber framed Tudor house - waterfront brick wall (1 of 1).jpg",
             "lakeside-sailboat-reflection-landscape-photography-5.jpg.jpg",
             "waterfall-woodland-cascades-nature-photography-5.jpg.jpg",
             "candid - landscape - historic coastguard cottages in foreground with person walking near wooden gate and Seven Sisters cliffs in background.jpg",
             "lakeside-shoreline-trees-landscape-photography-6.jpg.jpg",
             "lakeside-pathway-hills-scenic-photography-7.jpg.jpg",
-            "candid - landscape - person with hat - standing - historic barn - corrugated shed - fence - trees (1 of 1).jpg",
             "lakeside-woodland-view-landscape-photography-8.jpg.jpg",
             "candid - landscape - small group of people standing near edge of high cliff overlooking the sea with distant sailboat.jpg",
             "lakeside-ripples-water-texture-photography-9.jpg.jpg",
             "candid - landscape - group of people standing near edge of chalk path with Seven Sisters cliff in background.jpg",
-            "candid - landscape - woman - walking - grass - historic timber framed buildings (1 of 1).jpg",
             "candid - landscape - woman carrying backpack and walking down coastal path with hikers and Seven Sisters cliffs in background.jpg",
             "candid - portrait - woman holding black parasol and vintage camera standing on coastal path near wire fence.jpg",
             "candid - portrait - young man in striped shirt standing on edge of white chalk cliff looking out to sea.jpg",
@@ -199,15 +209,23 @@
             "countryside - serenity - documentary - style - photography - west - wittering (1 of 1).jpg",
             "cyclist - in - motion - coastal - path - bognor - regis (1 of 1).jpg",
             "geometric - composition - coastal - landscape- photography - bognor - regis (1 of 1).jpg",
-            "historic - cathedral - architecture - dramatic - sky - photography - chichester - cathedral (1 of 1).jpg",
             "moody - coastal - candid - photography - bognor - regis (1 of 1).jpg",
             "relaxing - at - the - beach - documentary - photography - west - wittering (1 of 1).jpg",
-            "seaside - architecture - candid - documentary - photography - west - wittering (1 of 1).jpg",
             "seaside - documentary - photography - west - wittering (1 of 1).jpg",
             "solitary - figure - coastal - pier - bognor - regis (1 of 1).jpg"
         ];
 
         const streetFiles = [
+            // New Urban & Street
+            "urban - village - street - pub - photography - pooley - bridge.jpg",
+            "urban - shopkeeper - storefront - street - photography - pooley - bridge.jpg",
+            "urban - campervan - winding - road - trees - photography - ullswater.jpg",
+            "urban - castle - street - photography - carlisle.jpg",
+            "urban - stone - archway - street - photography - carlisle.jpg",
+            "urban - street - passerby - documentary - photography - carlisle.jpg",
+            "urban - cyclist - pier - lake - photography - glenridding.jpg",
+
+            // Existing Street & Urban
             "untitled (1 of 1).jpg",
             "untitled (12 of 1).jpg",
             "untitled (3 of 1).jpg",
@@ -248,10 +266,6 @@
             "untitled (38 of 1).jpg",
             "candid - alleyway - woman smoking cigarette next to rubbish bins - framed by ornate metal gate in Arundel.jpg",
             "candid - beach - stroll - coastal - documentary - photography - bognor - regis (1 of 1).jpg",
-            "candid - interior - cathedral nave - woman walking in sunlight - stone columns - stained glass windows (1 of 1).jpg",
-            "candid - moment - london - souvenir - shop - street - photography - notting - hill (1 of 1).jpg",
-            "candid - moment - urban - design - o2 - arena (1 of 1).jpg",
-            "candid - moment - urban - market - documentary - notting - hill (1 of 1).jpg",
             "candid - street - busker playing acoustic guitar and singing into microphone - standing outside Norfolk Arms pub in Arundel.jpg",
             "candid - street - cafe scene - man and woman sitting at table - child and woman walking past storefront window (1 of 1).jpg",
             "candid - street - cafe scene - woman sitting at outdoor table - reflection in window - man and woman walking past (1 of 1).jpg",
@@ -264,7 +278,6 @@
             "candid - street - man - woman - shopping - market stall - baskets (1 of 1).jpg",
             "candid - street - man and woman walking - historic building with domed roof - parked cars - stone wall (1 of 1).jpg",
             "candid - street - man walking - bicycle rider - bridge - modern apartment building with scaffolding (1 of 1).jpg",
-            "candid - street - portrait - documentary - notting - hill (1 of 1).jpg",
             "candid - street - scene - photography - north - london (2 of 1).jpg",
             "candid - street - street performer on stilts - juggling clubs - historic building facade - pedestrians watching (1 of 1).jpg",
             "candid - street - two people - walking - metallic sphere structure - circular pattern - modern building facade (1 of 1).jpg",
@@ -279,16 +292,30 @@
             "public - celebration - candid - street - photography - north - london (1 of 1).jpg",
             "urban - basketball - court - street - photography - o2 - arena (1 of 1).jpg",
             "urban - commute - candid - documentary - photography - o2 - arena (1 of 1).jpg",
-            "urban - crowd - documentary - photoggraphy - notting - hill (1 of 1).jpg",
-            "urban - documentary - photography - notting - hill (1 of 1).jpg",
             "urban - lifestyle - documentary - photography - north - london (1 of 1).jpg",
-            "urban - lifestyle - documentary - photography - north - london (2 of 1).jpg",
-            "urban - lifestyle - photography - notting - hill (1 of 1).jpg",
-            "urban - market - scene - photography - notting - hill (1 of 1).jpg",
-            "urban - market - street - documentary - notting - hill (1 of 1).jpg",
-            "urban - mural - art - street - photography - notting - hill (1 of 1).jpg",
-            "urban - reflection - candid - street - photography - notting - hill (1 of 1).jpg",
-            "urban - street - style - photography - notting - hill (1 of 1).jpg"
+            "urban - lifestyle - documentary - photography - north - london (2 of 1).jpg"
+        ];
+
+        const architectureFiles = [
+            // New Architecture
+            "urban - archway - architecture - photography - carlisle.jpg",
+            "urban - cathedral - ceiling - architecture - photography - carlisle.jpg",
+            "urban - cathedral - arches - architecture - photography - carlisle.jpg",
+            "urban - cathedral - organ - architecture - photography - carlisle.jpg",
+            "urban - castle - ruins - architecture - photography - carlisle.jpg",
+            "urban - castle - arch - ruins - photography - penrith.jpg",
+            "urban - station - hotel - castle - ruins - photography - penrith.jpg",
+            "urban - winding - road - bridge - photography - glenridding.jpg",
+
+            // Existing Architecture (Sorted from previous collections)
+            "calm - waters -reflected - architecture - photography - chichester (1 of 1).jpg",
+            "candid - landscape - historic castle tower - timber framed Tudor house - waterfront brick wall (1 of 1).jpg",
+            "candid - landscape - person with hat - standing - historic barn - corrugated shed - fence - trees (1 of 1).jpg",
+            "candid - landscape - woman - walking - grass - historic timber framed buildings (1 of 1).jpg",
+            "historic - cathedral - architecture - dramatic - sky - photography - chichester - cathedral (1 of 1).jpg",
+            "seaside - architecture - candid - documentary - photography - west - wittering (1 of 1).jpg",
+            "candid - interior - cathedral nave - woman walking in sunlight - stone columns - stained glass windows (1 of 1).jpg",
+            "candid - moment - urban - design - o2 - arena (1 of 1).jpg"
         ];
 
         function handleImgError(img) {
@@ -300,26 +327,21 @@
             }
         }
 
-        // Instant-load optimization: First 8 images load immediately (loading="eager"), remaining use lazy loading
-        const landscapeHTML = landscapeFiles.map((file, index) => {
-            const loadAttr = index < 8 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
-            return `
-                <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
-                    <img src="images/${file}" alt="Trogerism Photography" ${loadAttr} decoding="async" onerror="handleImgError(this)">
-                    <div class="watermark-text">&copy; Trogerism Photography</div>
-                </div>
-            `;
-        }).join('');
+        function buildGalleryHTML(filesArray) {
+            return filesArray.map((file, index) => {
+                const loadAttr = index < 8 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+                return `
+                    <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
+                        <img src="images/${file}" alt="Trogerism Photography" ${loadAttr} decoding="async" onerror="handleImgError(this)">
+                        <div class="watermark-text">&copy; Trogerism Photography</div>
+                    </div>
+                `;
+            }).join('');
+        }
 
-        const streetHTML = streetFiles.map((file, index) => {
-            const loadAttr = index < 8 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
-            return `
-                <div class="gallery-item" onclick="openLightbox(this.querySelector('img').src)">
-                    <img src="images/${file}" alt="Trogerism Photography" ${loadAttr} decoding="async" onerror="handleImgError(this)">
-                    <div class="watermark-text">&copy; Trogerism Photography</div>
-                </div>
-            `;
-        }).join('');
+        const landscapeHTML = buildGalleryHTML(landscapeFiles);
+        const streetHTML = buildGalleryHTML(streetFiles);
+        const architectureHTML = buildGalleryHTML(architectureFiles);
 
         function switchView(view) {
             document.querySelectorAll('.action-btn').forEach(btn => btn.classList.remove('active'));
@@ -327,6 +349,7 @@
             if (view === 'about') document.getElementById('btn-about').classList.add('active');
             if (view === 'landscapes') document.getElementById('btn-landscapes').classList.add('active');
             if (view === 'street') document.getElementById('btn-street').classList.add('active');
+            if (view === 'architecture') document.getElementById('btn-architecture').classList.add('active');
 
             document.querySelectorAll('.page-view').forEach(sec => sec.classList.remove('active-view'));
 
@@ -340,6 +363,9 @@
             } else if (view === 'street') {
                 document.getElementById('gallery-section').classList.add('active-view');
                 document.getElementById('gallery').innerHTML = streetHTML;
+            } else if (view === 'architecture') {
+                document.getElementById('gallery-section').classList.add('active-view');
+                document.getElementById('gallery').innerHTML = architectureHTML;
             }
             window.scrollTo({top: 0, behavior: 'smooth'});
         }
